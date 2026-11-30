@@ -33,13 +33,6 @@ Flutter Developer & Front-end Developer at **Clinic grid**, based in Diyala, Ira
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 ![Composer](https://img.shields.io/badge/Composer-885630?style=flat-square&logo=composer&logoColor=white)
 
-## Experience
-
-### Flutter Developer & Front-end Developer · Clinic grid
-*Oct 2026 – Present*
-
-### Flutter Developer & Front-end Developer · AHED
-*Sep 2024 – May 2026*
 
 ## Education
 
